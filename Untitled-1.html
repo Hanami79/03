@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Айзада — Пикми Богиня</title>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #ffd4f5, #ff9cd9, #ffcdf2);
+        background-size: 400% 400%;
+        animation: gradientMove 10s ease infinite;
+        font-family: 'Comic Sans MS', Arial, sans-serif;
+        color: #ff2e93;
+        margin: 0;
+        padding: 0;
+    }
+
+    @keyframes gradientMove {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    /* Меню */
+    .menu {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(8px);
+    }
+
+    .menu a {
+        padding: 10px 20px;
+        background: #ff7ccf;
+        border-radius: 15px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        text-shadow: 0 0 4px #ff1493;
+        box-shadow: 0 0 10px #ff5ac8;
+        transition: 0.3s;
+    }
+
+    .menu a:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px #ff1493;
+    }
+
+    /* Контейнер */
+    .container {
+        width: 90%;
+        max-width: 850px;
+        margin: auto;
+        background: rgba(255, 240, 250, 0.8);
+        padding: 25px;
+        border-radius: 25px;
+        box-shadow: 0 0 25px rgba(255, 0, 140, 0.3);
+        margin-top: 20px;
+        backdrop-filter: blur(6px);
+        animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(30px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: #ff0fa8;
+        text-shadow: 0 0 10px #ff6bd7;
+    }
+
+    /* Фото */
+    .center-img {
+        display: flex;
+        justify-content: center;
+        margin: 25px 0;
+    }
+
+    .glow-img {
+        width: 260px;
+        border-radius: 25px;
+        box-shadow: 0 0 20px #ff69c9, 0 0 40px #ff91e8, 0 0 70px #ff30c7;
+        animation: pulseGlow 3s infinite;
+        border: 4px solid #ffb4e6;
+    }
+
+    @keyframes pulseGlow {
+        0% { box-shadow: 0 0 20px #ff69c9; }
+        50% { box-shadow: 0 0 40px #ff30c7; }
+        100% { box-shadow: 0 0 20px #ff69c9; }
+    }
+
+    .section {
+        background: #ffe1f3;
+        padding: 18px;
+        border-radius: 15px;
+        margin-top: 20px;
+        box-shadow: 0 0 10px rgba(255, 0, 150, 0.2);
+    }
+
+    /* Переписки */
+    .chat {
+        background: #fff5fb;
+        border-radius: 15px;
+        padding: 15px;
+        margin: 10px 0;
+        box-shadow: 0 0 10px rgba(255, 0, 200, 0.2);
+    }
+
+    .aiz {
+        color: #ff3aa3;
+        font-weight: bold;
+    }
+    .adai {
+        color: #8b2bff;
+        font-weight: bold;
+    }
+
+    /* Летающие сердечки */
+    .heart {
+        position: fixed;
+        color: #ff4da6;
+        font-size: 20px;
+        animation: floatHearts 6s linear infinite;
+        opacity: 0.7;
+        z-index: 999;
+    }
+
+    @keyframes floatHearts {
+        from { transform: translateY(100vh) translateX(0); opacity: 1; }
+        to { transform: translateY(-10vh) translateX(40px); opacity: 0; }
+    }
+</style>
+
+</head>
+<body>
+
+<!-- ЛЕТАЮЩИЕ СЕРДЦА -->
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 500);
+</script>
+
+<!-- МЕНЮ -->
+<div class="menu">
+    <a href="#aizada">Айзада</a>
+    <a href="#adai">Адай</a>
+    <a href="#facts">Факты</a>
+    <a href="#chat">Переписки</a>
+</div>
+
+<div class="container">
+
+    <h1 id="aizada">🌸 Айзада — пикми легенда 🌸</h1>
+
+    <div class="center-img">
+        <img class="glow-img" src="1.jpeg" alt="Айзада">
+    </div>
+
+    <!-- ФАКТЫ АЙЗАДЫ -->
+    <div class="section" id="facts">
+        <h2>💖 Пикми-факты про Айзаду</h2>
+
+        <p>1. Когда Айзада улыбается — у солнца появляется конкурент.</p>
+        <p>2. Её настроение регулирует погоду в радиусе 20 км.</p>
+        <p>3. Её имя звучит, как если бы сахар умел разговаривать.</p>
+        <p>4. Даже зеркала краснеют, когда она к ним подходит.</p>
+        <p>5. Она способна поднять настроение человеку, с которым даже Wi-Fi не справляется.</p>
+        <p>6. Если она моргнёт — вселенная добавляет один розовый пиксель.</p>
+
+        <!-- ДОБАВЛЕННЫЕ ФАКТЫ -->
+        <p>7. Если Айзада пожелает удачи — у тебя +80% к удаче.</p>
+        <p>8. Когда она смеётся, где-то рождается новый котёнок.</p>
+        <p>9. В её сумке всегда есть что-то розовое.</p>
+        <p>10. Она видит ложь за 0.4 секунды.</p>
+        <p>11. Её голос — чистый сахар.</p>
+        <p>12. Если Айзада пропадает — Адай начинает поиски.</p>
+        <p>13. Она не злится — она тихо обижается. И это страшнее.</p>
+        <p>14. Если молчит — значит кто-то виноват (обычно Адай).</p>
+        <p>15. Может не отвечать 3 часа, а потом написать «сорри я ела».</p>
+        <p>16. Она милость уровня «100/10».</p>
+    </div>
+
+    <!-- ФАКТЫ ПРО АДАЯ -->
+    <div class="section" id="adai">
+        <h2>💗 Факты про Адая — «недо-друга»</h2>
+        <p>1. Говорит «мне всё равно», но лайки считает быстрее калькулятора.</p>
+        <p>2. Если Айзада молчит — он обновляет чат 14 раз в минуту.</p>
+        <p>3. Умеет быть серьёзным, но не при ней.</p>
+        <p>4. Его суперсила — делать вид, что ему не нравится, хотя нравится ОЧЕНЬ.</p>
+
+        <!-- ДОБАВЛЕНО -->
+        <p>5. Смотрит её фото тайком.</p>
+        <p>6. Если Айзада обиделась — режим «умоляющий». </p>
+        <p>7. «Я занят» = ложь, если ей надо.</p>
+        <p>8. Заметил аватарку, но делает вид что нет.</p>
+        <p>9. Помнит её мелочи.</p>
+        <p>10. Не ревнует… просто спрашивает «кто это?».</p>
+        <p>11. Если она пишет — он счастлив.</p>
+    </div>
+
+    <!-- ПЕРЕПИСКИ -->
+    <div class="section" id="chat">
+        <h2>💬 Переписки Айзады и Адая</h2>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> я устала 😔</p>
+            <p><span class="adai">Адай:</span> от кого скажи, я его уроню</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> купила чай</p>
+            <p><span class="adai">Адай:</span> почему мне не взяла? 😐</p>
+            <p><span class="aiz">Айзада:</span> хочешь, поделюсь?</p>
+            <p><span class="adai">Адай:</span> я хотел, чтобы ты мне сама предложила 😭</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> я красивая?</p>
+            <p><span class="adai">Адай:</span> ты вопрос задаёшь или провоцируешь?</p>
+        </div>
+
+        <!-- ДОБАВЛЕННЫЕ ПЕРЕПИСКИ -->
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> мне скучно…</p>
+            <p><span class="adai">Адай:</span> давай скучать рядом</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> мне холодно</p>
+            <p><span class="adai">Адай:</span> на кого орать чтобы включили тепло?</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> я обиделась</p>
+            <p><span class="adai">Адай:</span> куда мне прийти чтобы извиниться?</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> я не знаю что надеть…</p>
+            <p><span class="adai">Адай:</span> надевай то, в чём придёшь ко мне</p>
+        </div>
+
+        <div class="chat">
+            <p><span class="aiz">Айзада:</span> я голодная</p>
+            <p><span class="adai">Адай:</span> адрес говори — оформляю доставку</p>
+        </div>
+    </div>
+
+    <!-- ПИКМИ ФРАЗЫ -->
+    <div class="section">
+        <h2>🌺 Айзада говорит как пикми</h2>
+        <p>— я не злюсь… просто тихо страдаю.</p>
+        <p>— я маленькая… 162 — это маленькая и точка.</p>
+        <p>— мне не нужно много внимания… просто всё.</p>
+        <p>— я не ревную… просто наблюдаю.</p>
+        <p>— я обычная… (нет).</p>
+    </div>
+
+    <!-- СОВМЕСТИМОСТЬ -->
+    <div class="section">
+        <h2>💘 Совместимость Айзады и Адая</h2>
+        <p>• Пикми энергия: 97%</p>
+        <p>• Ревность скрытая: 89%</p>
+        <p>• Переписки 24/7: 93%</p>
+        <p>• Подколы друг друга: 100%</p>
+        <p>• Шанс быть вместе: <b>95%</b></p>
+    </div>
+
+</div>
+
+</body>
+</html>
